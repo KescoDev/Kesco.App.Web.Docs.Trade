@@ -1,0 +1,15 @@
+* { margin: 0; padding: 0; }
+body { margin: 0 10px; }
+h1 { font-size: 24px; margin-top: 20px; text-align:center; }
+h2 { font-size: 20px; margin-top: 20px; padding-left: 50px; }
+h3 { font-size: 16px; font-weight: bold; padding-left: 30px; }
+ul { list-style:disc outside none; margin:0 0 10px 35px; }
+ul.contents { list-style:circle outside none; }
+ul.contents a, ul.contents a:visited, .upLink a, .upLink a:hover { color: #1A3DC1; text-decoration: none; }
+li.level2 { list-style: none; padding-left: 20px; }
+span.leftImg { float: left; margin: 0 15px; padding: 5px; border:1px solid; }
+img.textImg { vertical-align: middle; }
+p { text-indent: 15px; margin: 0 0 10px; }
+p.clear { clear: both; padding-top: 15px; }
+span.key { font-size: 14px; font-style: italic; font-weight: bold; }
+p.upLink { padding-bottom:15px; text-align:right; font-weight:bold; }

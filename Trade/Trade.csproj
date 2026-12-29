@@ -1,0 +1,493 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <ProductVersion>7.10.3077</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{B1A18F50-7B8C-4174-AF8F-2AAF11AE3B10}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ApplicationIcon />
+    <AssemblyKeyContainerName />
+    <AssemblyName>Trade</AssemblyName>
+    <AssemblyOriginatorKeyFile />
+    <DefaultClientScript>JScript</DefaultClientScript>
+    <DefaultHTMLPageLayout>Grid</DefaultHTMLPageLayout>
+    <DefaultTargetSchema>IE50</DefaultTargetSchema>
+    <DelaySign>false</DelaySign>
+    <OutputType>Library</OutputType>
+    <RootNamespace>Trade</RootNamespace>
+    <RunPostBuildEvent>OnBuildSuccess</RunPostBuildEvent>
+    <StartupObject />
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <UseIISExpress>false</UseIISExpress>
+    <TargetFrameworkVersion>v4.5.2</TargetFrameworkVersion>
+    <TargetFrameworkProfile />
+    <SccProjectName>Svn</SccProjectName>
+    <SccLocalPath>Svn</SccLocalPath>
+    <SccAuxPath>Svn</SccAuxPath>
+    <SccProvider>SubversionScc</SccProvider>
+    <OldToolsVersion>4.0</OldToolsVersion>
+    <Use64BitIISExpress />
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <OutputPath>bin\</OutputPath>
+    <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
+    <BaseAddress>285212672</BaseAddress>
+    <CheckForOverflowUnderflow>false</CheckForOverflowUnderflow>
+    <ConfigurationOverrideFile />
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DocumentationFile />
+    <DebugSymbols>true</DebugSymbols>
+    <FileAlignment>4096</FileAlignment>
+    <NoStdLib>false</NoStdLib>
+    <NoWarn />
+    <Optimize>false</Optimize>
+    <RegisterForComInterop>false</RegisterForComInterop>
+    <RemoveIntegerChecks>false</RemoveIntegerChecks>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <WarningLevel>4</WarningLevel>
+    <DebugType>full</DebugType>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <OutputPath>bin\</OutputPath>
+    <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
+    <BaseAddress>285212672</BaseAddress>
+    <CheckForOverflowUnderflow>false</CheckForOverflowUnderflow>
+    <ConfigurationOverrideFile />
+    <DefineConstants>TRACE</DefineConstants>
+    <DocumentationFile />
+    <DebugSymbols>false</DebugSymbols>
+    <FileAlignment>4096</FileAlignment>
+    <NoStdLib>false</NoStdLib>
+    <NoWarn />
+    <Optimize>true</Optimize>
+    <RegisterForComInterop>false</RegisterForComInterop>
+    <RemoveIntegerChecks>false</RemoveIntegerChecks>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <WarningLevel>4</WarningLevel>
+    <DebugType>none</DebugType>
+    <ErrorReport>prompt</ErrorReport>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="FredCK.FCKeditorV2, Version=2.2.2106.29421, Culture=neutral, PublicKeyToken=4f86767c9b519a06">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\_Assemblies\FredCK.FCKeditorV2.dll</HintPath>
+    </Reference>
+    <Reference Include="System">
+      <Name>System</Name>
+    </Reference>
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Data">
+      <Name>System.Data</Name>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Drawing">
+      <Name>System.Drawing</Name>
+    </Reference>
+    <Reference Include="System.Web">
+      <Name>System.Web</Name>
+    </Reference>
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Web.Services">
+      <Name>System.Web.Services</Name>
+    </Reference>
+    <Reference Include="System.Xml">
+      <Name>System.XML</Name>
+    </Reference>
+    <Reference Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AddSumm.aspx.cs">
+      <DependentUpon>AddSumm.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AddSumm.aspx.designer.cs">
+      <DependentUpon>AddSumm.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AktUsl.aspx.cs">
+      <DependentUpon>AktUsl.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AktUsl.aspx.designer.cs">
+      <DependentUpon>AktUsl.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AssemblyInfo.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="ChoosePP.aspx.cs">
+      <DependentUpon>ChoosePP.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ChoosePP.aspx.designer.cs">
+      <DependentUpon>ChoosePP.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Claim.aspx.cs">
+      <DependentUpon>Claim.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Claim.aspx.designer.cs">
+      <DependentUpon>Claim.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ClaimPosition.aspx.cs">
+      <DependentUpon>ClaimPosition.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ClaimPosition.aspx.designer.cs">
+      <DependentUpon>ClaimPosition.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Contact.aspx.cs">
+      <DependentUpon>Contact.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Contact.aspx.designer.cs">
+      <DependentUpon>Contact.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DialogCostRecalc.aspx.cs">
+      <DependentUpon>DialogCostRecalc.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DialogCostRecalc.aspx.designer.cs">
+      <DependentUpon>DialogCostRecalc.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DialogRecalc.aspx.cs">
+      <DependentUpon>DialogRecalc.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DialogRecalc.aspx.designer.cs">
+      <DependentUpon>DialogRecalc.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DialogUpdateTP.aspx.cs">
+      <DependentUpon>DialogUpdateTP.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DialogUpdateTP.aspx.designer.cs">
+      <DependentUpon>DialogUpdateTP.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Editor.aspx.cs">
+      <DependentUpon>Editor.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Editor.aspx.designer.cs">
+      <DependentUpon>Editor.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ExcelExport.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="FactUsl.aspx.cs">
+      <DependentUpon>FactUsl.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="FactUsl.aspx.designer.cs">
+      <DependentUpon>FactUsl.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Faktura.aspx.cs">
+      <DependentUpon>Faktura.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Faktura.aspx.designer.cs">
+      <DependentUpon>Faktura.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="get_aspx_ver.aspx.cs">
+      <DependentUpon>get_aspx_ver.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="get_aspx_ver.aspx.designer.cs">
+      <DependentUpon>get_aspx_ver.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Global.asax.cs">
+      <DependentUpon>Global.asax</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="GTD.aspx.cs">
+      <DependentUpon>GTD.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="GTD.aspx.designer.cs">
+      <DependentUpon>GTD.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="LinkedDocUsl.aspx.cs">
+      <DependentUpon>LinkedDocUsl.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="LinkedDocUsl.aspx.designer.cs">
+      <DependentUpon>LinkedDocUsl.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="List.aspx.cs">
+      <DependentUpon>List.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="List.aspx.designer.cs">
+      <DependentUpon>List.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Mris.aspx.cs">
+      <DependentUpon>Mris.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Mris.aspx.designer.cs">
+      <DependentUpon>Mris.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Nakladnaya.aspx.cs">
+      <DependentUpon>Nakladnaya.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Nakladnaya.aspx.designer.cs">
+      <DependentUpon>Nakladnaya.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="NakladnayaSigned.aspx.cs">
+      <DependentUpon>NakladnayaSigned.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="NakladnayaSigned.aspx.designer.cs">
+      <DependentUpon>NakladnayaSigned.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PassDeal.aspx.cs">
+      <DependentUpon>PassDeal.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PassDeal.aspx.designer.cs">
+      <DependentUpon>PassDeal.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Predoplata.aspx.cs">
+      <DependentUpon>Predoplata.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Predoplata.aspx.designer.cs">
+      <DependentUpon>Predoplata.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PredoplataPosition.aspx.cs">
+      <DependentUpon>PredoplataPosition.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PredoplataPosition.aspx.designer.cs">
+      <DependentUpon>PredoplataPosition.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SelectUslugi.aspx.cs">
+      <DependentUpon>SelectUslugi.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SelectUslugi.aspx.designer.cs">
+      <DependentUpon>SelectUslugi.aspx</DependentUpon>
+    </Compile>
+    <Content Include="AddSumm.aspx">
+      <SubType>Form</SubType>
+    </Content>
+    <Content Include="AktUsl.aspx">
+      <SubType>Form</SubType>
+    </Content>
+    <Content Include="ChoosePP.aspx">
+      <SubType>Form</SubType>
+    </Content>
+    <Content Include="Claim.aspx">
+      <SubType>Form</SubType>
+    </Content>
+    <Content Include="ClaimPosition.aspx">
+      <SubType>Form</SubType>
+    </Content>
+    <Content Include="Contact.aspx">
+      <SubType>Form</SubType>
+    </Content>
+    <Content Include="DialogCostRecalc.aspx" />
+    <Content Include="DialogRecalc.aspx" />
+    <Content Include="DialogUpdateTP.aspx" />
+    <Content Include="DistribDoc.aspx">
+      <SubType>Form</SubType>
+    </Content>
+    <Content Include="DistribUsl.aspx">
+      <SubType>Form</SubType>
+    </Content>
+    <Content Include="Editor.aspx" />
+    <Content Include="FactUsl.aspx">
+      <SubType>Form</SubType>
+    </Content>
+    <Content Include="Faktura.aspx" />
+    <Content Include="get_aspx_ver.aspx">
+      <SubType>Form</SubType>
+    </Content>
+    <Content Include="Global.asax">
+      <SubType>Component</SubType>
+    </Content>
+    <Content Include="GTD.aspx">
+      <SubType>Form</SubType>
+    </Content>
+    <Content Include="Hlp\AktUsl.htm" />
+    <Content Include="Hlp\Claim.htm" />
+    <Content Include="Hlp\Faktura.htm" />
+    <Content Include="Hlp\img\AktUsl_01.jpg" />
+    <Content Include="Hlp\img\AktUsl_02.jpg" />
+    <Content Include="Hlp\img\AktUsl_03.jpg" />
+    <Content Include="Hlp\img\AktUsl_04.jpg" />
+    <Content Include="Hlp\img\AktUsl_05.jpg" />
+    <Content Include="Hlp\img\AktUsl_06.jpg" />
+    <Content Include="Hlp\img\AktUsl_07.jpg" />
+    <Content Include="Hlp\img\Claim_01.jpg" />
+    <Content Include="Hlp\img\Contact.png" />
+    <Content Include="Hlp\img\DocDate.png" />
+    <Content Include="Hlp\img\DocValuta.png" />
+    <Content Include="Hlp\img\Edit.png" />
+    <Content Include="Hlp\img\Faktura_01.png" />
+    <Content Include="Hlp\img\Faktura_02.png" />
+    <Content Include="Hlp\img\Faktura_03.jpg" />
+    <Content Include="Hlp\img\Faktura_04.jpg" />
+    <Content Include="Hlp\img\Faktura_05.jpg" />
+    <Content Include="Hlp\img\Faktura_06.jpg" />
+    <Content Include="Hlp\img\Faktura_07.jpg" />
+    <Content Include="Hlp\img\Nakladnaya_01.png" />
+    <Content Include="Hlp\img\Nakladnaya_02.png" />
+    <Content Include="Hlp\img\Nakladnaya_03.png" />
+    <Content Include="Hlp\img\Nakladnaya_04.png" />
+    <Content Include="Hlp\img\Nakladnaya_05.jpg" />
+    <Content Include="Hlp\img\Nakladnaya_06.jpg" />
+    <Content Include="Hlp\img\Nakladnaya_07.jpg" />
+    <Content Include="Hlp\img\Nakladnaya_08.jpg" />
+    <Content Include="Hlp\img\Nakladnaya_09.jpg" />
+    <Content Include="Hlp\img\New.png" />
+    <Content Include="Hlp\img\Predoplata_01.png" />
+    <Content Include="Hlp\img\Predoplata_02.png" />
+    <Content Include="Hlp\img\Predoplata_03.png" />
+    <Content Include="Hlp\img\ReCalc.png" />
+    <Content Include="Hlp\img\SaveButton.jpg" />
+    <Content Include="Hlp\Nakladnaya.htm" />
+    <Content Include="Hlp\Predoplata.htm" />
+    <Content Include="Hlp\styles.css" />
+    <Content Include="LinkedDocUsl.aspx">
+      <SubType>Form</SubType>
+    </Content>
+    <Content Include="List.aspx">
+      <SubType>Form</SubType>
+    </Content>
+    <Content Include="Mris.aspx">
+      <SubType>Form</SubType>
+    </Content>
+    <Content Include="Nakladnaya.aspx">
+      <SubType>Form</SubType>
+    </Content>
+    <Content Include="NakladnayaSigned.aspx">
+      <SubType>Form</SubType>
+    </Content>
+    <Content Include="PassDeal.aspx">
+      <SubType>Form</SubType>
+    </Content>
+    <Content Include="Predoplata.aspx">
+      <SubType>Form</SubType>
+    </Content>
+    <Content Include="PredoplataPosition.aspx">
+      <SubType>Form</SubType>
+    </Content>
+    <Content Include="Print.aspx">
+      <SubType>Form</SubType>
+    </Content>
+    <Content Include="SelectUslugi.aspx" />
+    <Content Include="Web.config">
+      <SubType>Designer</SubType>
+    </Content>
+    <EmbeddedResource Include="AktUsl.aspx.et.resx">
+      <DependentUpon>AktUsl.aspx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AktUsl.aspx.resx">
+      <DependentUpon>AktUsl.aspx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AktUsl.aspx.ru.resx">
+      <DependentUpon>AktUsl.aspx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="get_aspx_ver.aspx.resx">
+      <DependentUpon>get_aspx_ver.aspx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Global.asax.resx">
+      <DependentUpon>Global.asax.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nakladnaya.aspx.et.resx">
+      <DependentUpon>Nakladnaya.aspx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nakladnaya.aspx.resx">
+      <DependentUpon>Nakladnaya.aspx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nakladnaya.aspx.ru.resx">
+      <DependentUpon>Nakladnaya.aspx.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Kesco.Lib.Log\Kesco.Lib.Log.csproj">
+      <Project>{FC924B22-160A-4F7F-98EB-63E420DE694E}</Project>
+      <Name>Log</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Kesco.Lib.Web.ConvertExtention\Kesco.Lib.Web.ConvertExtention.csproj">
+      <Project>{54285838-8D58-4BF0-9756-A2AD66E1524B}</Project>
+      <Name>Kesco.ConvertExtention</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Kesco.Lib.Web.DBManager\Kesco.Lib.Web.DBManager.csproj">
+      <Project>{8066C459-DFDE-49E3-A051-B189B895FA96}</Project>
+      <Name>Kesco.DBManager</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Kesco.Lib.Web.Config\Kesco.Lib.Web.Config.csproj">
+      <Project>{1B2ED593-CFC4-4C0E-980B-A407D506016A}</Project>
+      <Name>Kesco.Config</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Kesco.Lib.Web.Entities\Kesco.Lib.Web.Entities.csproj">
+      <Project>{0F8976F3-D31F-4545-8637-4C505D799B82}</Project>
+      <Name>Kesco.Entity</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Kesco.Lib.Web.Corporate\Kesco.Lib.Web.Corporate.csproj">
+      <Project>{391C207C-B9C6-43D3-9A92-69A60B6C6E32}</Project>
+      <Name>Kesco.Corporate</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Kesco.Lib.Web.DocTypes\Kesco.Lib.Web.DocTypes.csproj">
+      <Project>{35D2BE11-B756-4C51-918F-A1E9333D676C}</Project>
+      <Name>Kesco.Docs.DocType</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Kesco.Lib.Web.DataObjectModel\Kesco.Lib.Web.DataObjectModel.csproj">
+      <Project>{88C502A2-4FCD-4D27-9D6D-74ED1A5F3C8F}</Project>
+      <Name>Data</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <PropertyGroup>
+    <PreBuildEvent />
+    <PostBuildEvent>if  "$(ConfigurationName)" == "Release"  $(SolutionDir)_Application.cmd $(SolutionDir) $(ProjectName)</PostBuildEvent>
+  </PropertyGroup>
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>65387</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>http://localhost/TRADE</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+</Project>
